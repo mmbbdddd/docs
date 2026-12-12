@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="469ca396-ad71-4a40-a561-853c2c1b6433" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/img/DDD战术模型.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/DDD的不变变设计.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/AI.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/AI经验总结.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/codebase.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/复杂业务重构项目焦油坑经验总结.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/如何快速掌握一个业务领域.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/如何快速落地一个领域的架构.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/未来已来.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/架构.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/架构探索历程.MD" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/近年诸多中台的失败经验总结.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/经验总结/领域驱动战术设计.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/设计/1低熵设计.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/设计/2复杂度分离.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/设计/3关注点分离.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/设计/4不可变架构.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NMjk4aOsZKif24RbT7msCY128C" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="sortByType" value="true" />
+    <option name="sortKey" value="BY_TYPE" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/codes/github/dcos",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="469ca396-ad71-4a40-a561-853c2c1b6433" name="Changes" comment="" />
+      <created>1797063969467</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797063969467</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

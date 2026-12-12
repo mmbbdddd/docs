@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>架构体系脑图 · 低熵设计</title>
+<style>
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; margin: 24px auto; max-width: 920px;
+         line-height: 1.9; color: #222; }
+  h1 { font-size: 22px; } h1 small { color: #888; font-weight: normal; font-size: 14px; }
+  details { padding-left: 4px; }
+  details details { border-left: 1px solid #ddd; margin-left: 6px; padding-left: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details details summary { font-weight: normal; }
+  ul { list-style: none; padding-left: 18px; margin: 4px 0; }
+  li::before { content: "· "; color: #999; }
+</style>
+</head>
+<body>
+<h1>低熵架构体系 <small>总复杂性＝必然复杂性＋熵 · 九篇全景脑图</small></h1>
+
+<details open><summary>01 本体：从系统到熵</summary><ul>
+  <li>系统与划界 — 边界是选择、选定边界才确定问题域、划界权＝问题定义权</li>
+  <li>复杂性三根源 — 数量、变化、不确定性（认知有限＋运行出错）</li>
+  <li>复杂性方程 — 总复杂性＝必然复杂性＋熵（熵＝偶然复杂性＝无效做功）</li>
+  <details><summary>四熵（MECE）</summary><ul>
+    <li>设计熵（人↔问题）— 理解偏差、抽象错位</li>
+    <li>技术熵（人↔载体）— 选型过重、落地副作用</li>
+    <li>组织熵（人↔人）— 分工混乱、利益拉扯、权责分裂</li>
+    <li>工程熵（人↔过程）— 试错返工、低效流程</li>
+  </ul></details>
+  <li>拓扑 — 网状耦合相乘 → 转移到统一抽象、压成星状/总线</li>
+  <li>道术分层 — 道（理性抽象）vs 术（载体副作用天梯：概念→代码→进程→人肉）</li>
+  <li>涌现与混沌 — 好涌现（TCP/IP、Unix 管道）vs 坏涌现（网状混沌）</li>
+</ul></details>
+
+<details open><summary>02 设计：低熵设计</summary><ul>
+  <li>节奏判断 — 未知/低复先快冲再复盘；已知高复高变契约与结构先行</li>
+  <li>熵转化律 — 允许用短期有界工程熵，置换长期不可逆设计熵</li>
+  <details><summary>变化×复杂度四象限</summary><ul>
+    <li>高变高复 → 引擎</li>
+    <li>高变低复 → 配置 / 表达式 / 脚本</li>
+    <li>低变高复 → 封装干净</li>
+    <li>低变低复 → 平铺直叙、别设计</li>
+  </ul></details>
+  <li>载体天梯 — 数据表→函数→对象→模块→单体→微服务，往上走前先确认下面没解</li>
+</ul></details>
+
+<details open><summary>03 设计：复杂度分离</summary><ul>
+  <li>四条切分线 — 业务与技术、逻辑与资源、流程与能力、变化与不变</li>
+  <details><summary>变化四形态（道）</summary><ul>
+    <li>数据变 → 表达式 / 映射</li>
+    <li>逻辑变 → 策略 / 脚本</li>
+    <li>流程变 → 流程编排</li>
+    <li>多重组合变 → 引擎（原子＋组合规则）</li>
+  </ul></details>
+  <li>拆与合 — 能不拆就不拆；引擎守点、编排串面</li>
+  <li>防反噬红线 — 原子正交、优先级仲裁、可观测可调试、防配置泥潭</li>
+</ul></details>
+
+<details open><summary>04 设计：关注点分离</summary><ul>
+  <li>两类拆分 — 纵向专业拆分（真关注点分离，聚焦不耗散）vs 横向工序拆分（流水线，正被 DevOps/AI 合并）</li>
+  <li>至高标准 — 无需理解（0 知识依赖 ＝ 人与专业的 MECE）；凡需补习对方内部知识处皆为抽象破口</li>
+  <li>破局机制 — 不靠全才，靠「关系的抽象」元层引擎（范畴论 / Transformer 同构）执行各领域语言</li>
+  <li>经典范例 — Unreal/USD、芯片 EDA/GDSII、LLVM IR、关系数据库 SQL 引擎</li>
+  <li>警惕异化 — 避免沦为人肉工单单点、自然语言传话扯皮、引擎硬编码业务特例</li>
+</ul></details>
+
+<details open><summary>05 设计：不可变架构</summary><ul>
+  <li>核心命题 — 不可变的是接缝，不是盒子（现代钢混框架、主板引脚）</li>
+  <details><summary>隔变化</summary><ul>
+    <li>运行环境 → 容器镜像（Docker）</li>
+    <li>接入协议 → 网关（Nginx / API Gateway）</li>
+    <li>数据源与格式 → ETL / 表达式</li>
+    <li>环境与参数 → 配置文件 / 配置表</li>
+    <li>业务流程 → 流程编排</li>
+    <li>通用能力 → 中间件 / PaaS</li>
+    <li>多重组合 → 引擎</li>
+  </ul></details>
+  <details><summary>隔故障</summary><ul>
+    <li>慢操作与外部依赖 → 异步、超时、熔断、隔离舱、降级</li>
+    <li>层间异常传播 → 统一异常边界，不逐层翻译叠加错误码</li>
+    <li>数据与交易差错 → 幂等、回滚、对账与补偿闭环</li>
+  </ul></details>
+  <li>演进与退役 — 盒子内留挂载点、盒子外走绞杀协议、契约纯度决定退役成本</li>
+</ul></details>
+
+<details open><summary>06 建模：对不变建模</summary><ul>
+  <li>建模必须依赖不变 — 没有干净的模型、未必识别得出、业务一变就留不住</li>
+  <details><summary>两层不变</summary><ul>
+    <li>外层 — 交易结构：利益格局定；点（交易的角色、人）→ 线（连接他们的业务）→ 面（可能性和变化）</li>
+    <li>内层 — 变化结构：变化不能一个个建，只能看它的结构；数据变、逻辑变、流程变、组合变</li>
+    <li>域划多大 — 应用层人是决定性的；技术层时间和路径是决定性的</li>
+  </ul></details>
+  <li>怎么找 — 抓点、连线、铺面 → 变化词典（菜单vs订单）＋ DCR 五行分析矩阵</li>
+  <li>不变的设计 — 有限的积木＋配置表组合，配置表结构不可变；太重的点往回收成原子＋组合规则</li>
+  <li>提炼门槛 — 敢忘细节，解法在 07 篇</li>
+  <li>落地路径 — 新系统三步走；老系统三版覆盖绞杀迁移</li>
+</ul></details>
+
+<details open><summary>07 组织：人与协作</summary><ul>
+  <details><summary>两段式闭环</summary><ul>
+    <li>划界前 — 管理与关系先于技术；防划界权与后果权分裂</li>
+    <li>定域后 — 边界选择→团队规模→信息回路→细节是否垄断地位→组织熵</li>
+  </ul></details>
+  <li>组织形态 — 单域手术刀团队（外科手术团队、Linux 内核）；多域多星分形防大中台过载</li>
+  <li>宪法治理 — 业务共建引擎、独裁载体是硬契约、第一产出物制度</li>
+  <li>位置与高层 — 建模岗 KPI 三件套、可替代才光荣、高层授权与方法缺一不可</li>
+</ul></details>
+
+<details open><summary>08 案例：成败实证</summary><ul>
+  <details><summary>成功实证（六大典范）</summary><ul>
+    <li>Unix 管道 — 流程与能力分离＋不可变文本流接缝</li>
+    <li>TCP/IP 沙漏模型与 HTTP — 极简公共契约托起全球生态</li>
+    <li>标准集装箱与 Docker — 锁死外部载体与运行环境变化</li>
+    <li>Spark RDD 与 Git 对象模型 — 独裁核心原子＋封闭组合规则</li>
+    <li>Stripe API 版本接缝 — 接缝向后兼容、内部大胆演化</li>
+    <li>WhatsApp 与 SQLite — 精干手术刀团队＋低熵选型＋硬防测试</li>
+  </ul></details>
+  <details><summary>失败实证（六大反例）</summary><ul>
+    <li>过度微服务拆分 — Prime Video 回调单体降本约 90%</li>
+    <li>配置化失控 — Cloudflare 2019 正则规则 27 分钟打满全球 CPU</li>
+    <li>缺不可变部署与熔断 — 骑士资本 45 分钟亏损约 4.4 亿美元</li>
+    <li>企业大中台失灵 — 多域硬揉进单星中心，沦为效率与利益单点</li>
+    <li>ESB 总线泥球 — 业务特例污染中心总线，膨胀成黑盒</li>
+    <li>分布式级联雪崩 — 缺水密隔舱与熔断，慢请求跨层拖垮核心</li>
+  </ul></details>
+  <li>败因四类 — 严格对应设计、技术、组织、工程四熵</li>
+  <li>分水岭 — 手段不决定成败，复杂度识别分离与收拢决定</li>
+</ul></details>
+
+<details open><summary>09 AI：工程化新篇</summary><ul>
+  <li>前置判断 — 最大瓶颈往往在需求混沌与组织熵，先澄清标准化需求</li>
+  <details><summary>道不变，术迁移</summary><ul>
+    <li>三层空间 — 规则空间 ⊃ 可达空间 ⊃ 人类实践空间（AlphaGo 类比）</li>
+    <li>经济学迁移 — 研发态省人力配置化被代码再生替代；运行态实时动态变化仍需引擎</li>
+  </ul></details>
+  <details><summary>三层纵深防御</summary><ul>
+    <li>规范与空间索引 — 分目录索引，定死优先级：需求＞设计＞代码</li>
+    <li>软防 — 纪律提示词，概率压低忘上下文与跑偏</li>
+    <li>硬防 — 防腐层＋确定性门禁（编译、强类型、Schema、自动测试）托底</li>
+  </ul></details>
+  <li>Agent 契合 — 流程编排切短上下文降幻觉；提问式引导；人机对抗靠客观锚物</li>
+  <li>适用疆界 — 道层普适；术层在复杂交易与企业核心系统充分验证，外域坦诚留白</li>
+</ul></details>
+
+</body>
+</html>
