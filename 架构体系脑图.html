@@ -67,7 +67,7 @@
 </ul></details>
 
 <details open><summary>05 设计：不可变架构</summary><ul>
-  <li>核心命题 — 不可变的是接缝，不是盒子（现代钢混框架、主板引脚）</li>
+  <li>核心命题 — 不可变的是耦合，不是盒子（现代钢混框架、主板引脚）</li>
   <details><summary>隔变化</summary><ul>
     <li>运行环境 → 容器镜像（Docker）</li>
     <li>接入协议 → 网关（Nginx / API Gateway）</li>
@@ -110,11 +110,11 @@
 
 <details open><summary>08 案例：成败实证</summary><ul>
   <details><summary>成功实证（六大典范）</summary><ul>
-    <li>Unix 管道 — 流程与能力分离＋不可变文本流接缝</li>
+    <li>Unix 管道 — 流程与能力分离＋不可变文本流耦合</li>
     <li>TCP/IP 沙漏模型与 HTTP — 极简公共契约托起全球生态</li>
     <li>标准集装箱与 Docker — 锁死外部载体与运行环境变化</li>
     <li>Spark RDD 与 Git 对象模型 — 独裁核心原子＋封闭组合规则</li>
-    <li>Stripe API 版本接缝 — 接缝向后兼容、内部大胆演化</li>
+    <li>Stripe API 版本耦合 — 耦合向后兼容、内部大胆演化</li>
     <li>WhatsApp 与 SQLite — 精干手术刀团队＋低熵选型＋硬防测试</li>
   </ul></details>
   <details><summary>失败实证（六大反例）</summary><ul>
